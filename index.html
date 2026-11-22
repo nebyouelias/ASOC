@@ -60,7 +60,14 @@
     "url": "https://asoc-africanstroke.org/"
   },
   "organizer": [
-    {"@type": "Organization", "name": "African Stroke Organization", "url": "https://aso-african-stroke.org/"}
+    {"@type": "Organization", "name": "African Stroke Organization", "url": "https://aso-african-stroke.org/"},
+    {"@type": "Organization", "name": "UT Southwestern Medical Center", "url": "https://www.utsouthwestern.edu/"}
+  ],
+  "sponsor": [
+    {"@type": "Organization", "name": "African Diaspora Stroke Alliance Foundation (ADSAF)"},
+    {"@type": "Organization", "name": "Moleac"},
+    {"@type": "Organization", "name": "Angels Initiative", "url": "https://www.angels-initiative.com/"},
+    {"@type": "Organization", "name": "Zeenat Qureshi Stroke Institutes (ZQSI)", "url": "https://zqsi.org/"}
   ],
   "offers": {
     "@type": "Offer",
@@ -224,16 +231,20 @@ h1 em{font-style:italic;color:var(--gold)}
 
 /* sponsors strip */
 .spon-strip{background:var(--white);border-top:1px solid var(--mist);border-bottom:1px solid var(--mist)}
-.spon-strip .wrap{display:flex;align-items:center;gap:34px;flex-wrap:wrap;padding-top:30px;padding-bottom:30px}
-.spon-strip .lab{font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:#6b7ba3;font-weight:800;flex:none}
-.spon-strip .mk{display:inline-flex;align-items:center;gap:16px;text-decoration:none}
-.spon-strip .mk img{width:58px;height:58px;border-radius:50%;background:#fff;display:block;flex:none}
-.spon-strip .nm{display:flex;flex-direction:column;justify-content:center;border-left:3px solid var(--gold);padding-left:16px}
-.spon-strip .nm b{font-family:var(--display);font-size:1.22rem;color:var(--navy);line-height:1.15}
-.spon-strip .nm small{font-size:.76rem;letter-spacing:.13em;text-transform:uppercase;color:var(--royal);font-weight:700;margin-top:4px}
+.spon-strip .wrap{display:flex;align-items:center;gap:22px 34px;flex-wrap:wrap;padding-top:28px;padding-bottom:28px}
+.spon-strip .grp{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.spon-strip .lab{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:#6b7ba3;font-weight:800;flex:none;max-width:12ch;line-height:1.35}
+.spon-strip .mk{display:inline-flex;align-items:center;justify-content:center;height:64px;padding:8px 14px;background:#fff;border:1px solid var(--mist);border-radius:12px;text-decoration:none;transition:border-color .2s,box-shadow .2s}
+.spon-strip .mk:hover{border-color:var(--gold);box-shadow:0 6px 16px rgba(27,42,107,.08)}
+.spon-strip .mk img{height:100%;width:auto;display:block}
+.spon-strip .mk.utsw img{height:34px}
+.spon-strip .mk.moleac img{height:40px}
+.spon-strip .mk.zqsi{gap:10px;padding-right:16px}
+.spon-strip .mk.zqsi img{border-radius:50%}
+.spon-strip .mk.zqsi span{font-family:var(--display);font-weight:700;font-size:.98rem;color:var(--navy);line-height:1.15}
 .spon-strip a.more{margin-left:auto;font-weight:700;color:var(--royal);text-decoration:none;font-size:.92rem}
 .spon-strip a.more:hover{text-decoration:underline}
-@media(max-width:640px){.spon-strip .wrap{gap:18px}.spon-strip a.more{margin-left:0}}
+@media(max-width:640px){.spon-strip .wrap{gap:18px}.spon-strip .grp{gap:10px}.spon-strip .lab{max-width:none;flex-basis:100%}.spon-strip .mk{height:56px}.spon-strip a.more{margin-left:0}}
 
 /* ---------- tibeb pattern strips ---------- */
 .announce.reg{background:linear-gradient(120deg,#154C9E,#1C63C9)}
@@ -345,6 +356,8 @@ h2{font-family:var(--display);font-weight:600;font-size:clamp(1.8rem,3.4vw,2.6re
 .host-card .sub{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:#6b7ba3;font-weight:600;margin-bottom:16px}
 .host-card p{font-size:.92rem;color:#33427A}
 @media(max-width:860px){.host{grid-template-columns:1fr}}
+.host-with{max-width:620px;margin:22px auto 0;text-align:center;font-size:.95rem;color:#33427A}
+.host-with b{color:var(--navy)}
 
 .learn-more{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;font-size:.86rem;color:var(--royal);border:1.5px solid var(--royal);border-radius:999px;padding:9px 22px;margin-top:18px;transition:background .2s,color .2s}
 .learn-more:hover{background:var(--royal);color:#fff}
@@ -568,10 +581,22 @@ footer{background:var(--ink);color:#B9C6E4;padding:56px 0 40px;font-size:.88rem}
 </section>
 
 <!-- ================= SPONSORS STRIP ================= -->
-<section class="spon-strip" aria-label="Conference sponsors">
+<section class="spon-strip" aria-label="Conference partners and sponsors">
   <div class="wrap">
-    <span class="lab">Supported by</span>
-    <a class="mk" href="sponsors.html"><img src="sponsor-zqsi.png" width="58" height="58" alt="Zeenat Qureshi Stroke Institutes logo"><span class="nm"><b>Zeenat Qureshi</b><small>Stroke Institutes</small></span></a>
+    <div class="grp">
+      <span class="lab">In collaboration with</span>
+      <a class="mk utsw" href="sponsors.html"><img src="partner-utsw.png" width="172" height="34" alt="UT Southwestern Medical Center logo"></a>
+    </div>
+    <div class="grp">
+      <span class="lab">Powered by</span>
+      <a class="mk" href="sponsors.html"><img src="partner-adsaf.png" width="37" height="48" alt="African Diaspora Stroke Alliance Foundation (ADSAF) logo"></a>
+    </div>
+    <div class="grp">
+      <span class="lab">Sponsored by</span>
+      <a class="mk moleac" href="sponsors.html"><img src="sponsor-moleac.png" width="67" height="40" alt="Moleac logo"></a>
+      <a class="mk" href="sponsors.html"><img src="sponsor-angels.png" width="96" height="48" alt="Angels Initiative logo"></a>
+      <a class="mk zqsi" href="sponsors.html"><img src="sponsor-zqsi.png" width="48" height="48" alt="Zeenat Qureshi Stroke Institutes logo"><span>Zeenat Qureshi<br>Stroke Institutes</span></a>
+    </div>
     <a class="more" href="sponsors.html">Our sponsors &rarr;</a>
   </div>
 </section>
@@ -728,6 +753,7 @@ footer{background:var(--ink);color:#B9C6E4;padding:56px 0 40px;font-size:.88rem}
         <a class="learn-more" href="https://aso-african-stroke.org/" target="_blank" rel="noopener">Learn More →</a>
       </div>
     </div>
+    <p class="host-with">ASOC 2026 is convened by the African Stroke Organization in collaboration with <b>UT Southwestern Medical Center</b>, and powered by the <b>African Diaspora Stroke Alliance Foundation (ADSAF)</b>.</p>
   </div>
 </section>
 

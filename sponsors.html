@@ -113,6 +113,21 @@ section.block{background:var(--paper);padding:72px 0}
 .sponsor .visit{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-weight:700;color:var(--royal);text-decoration:none}
 .sponsor .visit:hover{text-decoration:underline}
 @media(max-width:720px){.sponsor{grid-template-columns:1fr;gap:22px;padding:26px}}
+.sp-group{margin-top:34px}
+.sp-group>.lab{font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:#6b7ba3;font-weight:800;margin-bottom:14px}
+.tiles{display:grid;gap:22px}
+.tiles.two{grid-template-columns:repeat(2,1fr)}
+.tiles.three{grid-template-columns:repeat(3,1fr)}
+.tile{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--mist);border-top:5px solid var(--gold);border-radius:18px;padding:26px 26px 24px;box-shadow:0 10px 30px rgba(27,42,107,.07)}
+.tile .lg{height:120px;display:flex;align-items:center;justify-content:center;background:var(--paper);border:1px solid var(--mist);border-radius:12px;padding:16px;margin-bottom:18px}
+.tile .lg img{max-height:100%;max-width:100%;width:auto;height:auto}
+.tile .lg img.round{border-radius:50%}
+.tile .lg img.small{height:48px}
+.tile h3{font-family:var(--display);font-size:1.22rem;color:var(--navy);line-height:1.25}
+.tile p{font-size:.92rem;color:#33427A;margin-top:8px}
+.tile .visit{display:inline-flex;align-items:center;gap:8px;margin-top:auto;padding-top:14px;font-weight:700;color:var(--royal);text-decoration:none;font-size:.92rem}
+.tile .visit:hover{text-decoration:underline}
+@media(max-width:860px){.tiles.two,.tiles.three{grid-template-columns:1fr}}
 
 .zoom-cta{display:inline-flex;align-items:center;gap:10px;margin-top:26px;background:var(--royal);color:#fff;font-weight:700;font-size:1.05rem;padding:17px 34px;border-radius:14px;text-decoration:none;box-shadow:0 10px 28px rgba(28,99,201,.32);transition:transform .15s,box-shadow .15s}
 .zoom-cta:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(28,99,201,.42)}
@@ -238,12 +253,52 @@ footer{background:var(--ink);color:#B9C6E4;padding:48px 0 36px;font-size:.88rem}
 
 <section class="block" id="sponsors">
   <div class="wrap">
-    <p class="kicker">Conference Sponsor</p>
+    <p class="kicker">Partners &amp; Sponsors</p>
     <h2>Supporting ASOC 2026</h2>
+    <p class="body">ASOC 2026 is convened by the African Stroke Organization in collaboration with UT Southwestern Medical Center, powered by ADSAF, and sponsored by Moleac, Angels Initiative and Zeenat Qureshi Stroke Institutes.</p>
+
+    <div class="tiles two">
+      <div class="sp-group">
+        <p class="lab">In collaboration with</p>
+        <div class="tile">
+          <div class="lg"><img src="partner-utsw.png" width="360" height="71" alt="UT Southwestern Medical Center logo"></div>
+          <h3>UT Southwestern Medical Center</h3>
+          <a class="visit" href="https://www.utsouthwestern.edu/" target="_blank" rel="noopener">Visit utsouthwestern.edu &rarr;</a>
+        </div>
+      </div>
+      <div class="sp-group">
+        <p class="lab">Powered by</p>
+        <div class="tile">
+          <div class="lg"><img src="partner-adsaf.png" width="66" height="86" alt="African Diaspora Stroke Alliance Foundation (ADSAF) logo"></div>
+          <h3>African Diaspora Stroke Alliance Foundation (ADSAF)</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="sp-group">
+      <p class="lab">Sponsored by</p>
+      <div class="tiles three">
+        <div class="tile">
+          <div class="lg"><img class="small" src="sponsor-moleac.png" width="80" height="48" alt="Moleac logo"></div>
+          <h3>Moleac</h3>
+        </div>
+        <div class="tile">
+          <div class="lg"><img src="sponsor-angels.png" width="180" height="91" alt="Angels Initiative logo"></div>
+          <h3>Angels Initiative</h3>
+          <a class="visit" href="https://www.angels-initiative.com/" target="_blank" rel="noopener">Visit angels-initiative.com &rarr;</a>
+        </div>
+        <div class="tile">
+          <div class="lg"><img class="round" src="sponsor-zqsi.png" width="88" height="88" alt="Zeenat Qureshi Stroke Institutes logo"></div>
+          <h3>Zeenat Qureshi Stroke Institutes (ZQSI)</h3>
+          <a class="visit" href="https://zqsi.org" target="_blank" rel="noopener">Visit zqsi.org &rarr;</a>
+        </div>
+      </div>
+    </div>
+
     <div class="sponsor">
       <div class="sp-logo"><img src="sponsor-zqsi.png" width="188" height="188" alt="Zeenat Qureshi Stroke Institutes logo"></div>
       <div>
-        <p class="tier">Sponsor</p>
+        <p class="tier">About our sponsor</p>
         <h3>Zeenat Qureshi Stroke Institutes (ZQSI)</h3>
         <p>Zeenat Qureshi Stroke Institutes (ZQSI) is a U.S.-based non-profit advancing stroke prevention, education, and research in honor of Zeenat Qureshi&rsquo;s belief in the transformative power of learning. The organization brings together clinical leadership, global collaboration, and practical programs designed to improve stroke awareness, care access, and evidence-based treatment.</p>
         <a class="visit" href="https://zqsi.org" target="_blank" rel="noopener">Visit zqsi.org &rarr;</a>
